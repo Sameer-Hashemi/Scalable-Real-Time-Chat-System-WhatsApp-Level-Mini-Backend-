@@ -1,0 +1,6 @@
+{
+  "name": "Production-Grade Real-Time Chat",
+  "description": "Scalable full-stack chat with Express, WebSockets, Redis pub/sub, and PostgreSQL. Demonstrates resilient messaging, presence, and delivery ACKs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
